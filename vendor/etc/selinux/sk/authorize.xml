@@ -18,20 +18,6 @@
         </method>
     </service>
 
-    <service name="TimaService">
-        <method name="attestation">
-            <package name="com.sec.enterprise.knox.attestation" seinfo="platform" />
-            <package name="com.samsung.android.knox.attestation" seinfo="platform" />
-        </method>
-        <method name="checkAttestationAccessPermission">
-            <package name="com.samsung.android.spayfw" seinfo="platform" />
-            <package name="com.samsung.android.spay" seinfo="platform" />
-            <package name="com.samsung.android.spaymini" seinfo="platform" />
-            <package name="com.sec.enterprise.knox.cloudmdm.smdms" seinfo="platform" />
-            <package name="com.samsung.klmsagent" seinfo="platform" />
-        </method>
-    </service>
-
     <service name="PersonaManagerService">
         <!-- KNOX3.0_START -->
         <method name="getPersonaCacheValue">
@@ -99,18 +85,6 @@
         </method>
         <!-- KNOX3.0_END -->
 
-        <method name="getFidoRpContext">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="setFidoRpContext">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.android.settings" seinfo="shared" />
-        </method>
-
         <method name="getInstance">
             <seinfo value="release" />
             <seinfo value="media" />
@@ -138,20 +112,6 @@
             <package name="com.sec.knox.securehandler" seinfo="platform" />
         </method>
 
-        <method name="resetPersonaDataPartition">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="unInstallSystemApplications">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
         <method name="PersonaHandler">
             <seinfo value="release" />
             <seinfo value="media" />
@@ -161,42 +121,16 @@
             <package name="com.sec.knox.securehandler" seinfo="platform" />
         </method>
 
-        <method name="addAppListForPersona">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="onWakeLockChange">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="notifyKeyguardShow">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
         <method name="updateProfileActivityTimeFromKnox">
             <seinfo value="platform" />
             <seinfo value="shared" />
             <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
         </method>
 
-        <method name="resetPersonaPassword">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
         <method name="postActiveUserChange">
             <seinfo value="platform" />
             <seinfo value="shared" />
         </method>
-
-        <method name="showKeyguard">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
 
         <method name="setFocusedLauncherId">
             <seinfo value="platform" />
@@ -216,12 +150,6 @@
         <method name="getContainerCriticalApps">
             <seinfo value="platform" />
             <seinfo value="shared" />
-        </method>
-
-        <method name="startActivityThroughPersona">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.samsung.knox.securefolder" seinfo="platform" />
         </method>
 
         <method name="broadcastIntentThroughPersona">
@@ -244,148 +172,10 @@
             <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
             <package name="com.samsung.android.knox.containerdesktop" seinfo="platform" />
         </method>
-
-        <method name="CMFALock">
-            <package name="com.samsung.android.cmfa.framework" seinfo="platform" />
-            <package name="com.samsung.android.cmfa.framework" seinfo="shared" />
-        </method>
-
-        <method name="CMFAUnLock">
-            <package name="com.samsung.android.cmfa.framework" seinfo="platform" />
-            <package name="com.samsung.android.cmfa.framework" seinfo="shared" />
-        </method>
     </service>
 
     <service name="RCPManagerService">
-        <method name="queryProvider">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="queryAllProviders">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="registerProvider">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="registerSync">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="registerRCPGlobalContactsDir">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="registerCommandExe">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
         <method name="registerRCPInterface">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="executeCommandForPersona">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="switchPersona">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getPolicy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="refreshClipboard">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="getUsersToSyncFrom">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="setupClipbardSandbox">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="saveSharedSandbox">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="copyClipboardFile">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="deleteClipboardFile">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="getRCPProxy">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -398,14 +188,6 @@
             <seinfo value="platform" />
             <seinfo value="shared" />
             <package name="com.google.android.packageinstaller" seinfo="default" />
-        </method>
-
-        <method name="getCallerInfo">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="copyFile">
@@ -440,33 +222,9 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="registerExchangeData">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="exchangeData">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="onUserSwitching">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="onUserSwitchComplete">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -494,36 +252,11 @@
             <seinfo value="shared" />
         </method>
 
-        <method name="handleShortcut">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="checkSAccount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="checkSAccountPassword">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
         <method name="getFiles">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="deleteFile">
@@ -531,7 +264,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="getFileInfo">
@@ -539,7 +271,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="copyChunks">
@@ -547,41 +278,9 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="cancelCopyChunks">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="changePermissionMigration">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-        </method>
-
-        <method name="startRCPProxy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="onKnoxContainerLaunch">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="onStateChange">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -610,326 +309,6 @@
             <package name="com.samsung.android.knoxcts.pal.service" seinfo="platform" />
         </method>
     </service>
-
-    <service name="Proxy">
-        <method name="setSessionId">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="doSync">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="deletePersonaData">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="singleClipDeleted">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="allClipsCleared">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="execute">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="queryProvider">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="getCallerInfoDetails">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="queryAllProviders">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="setupClipboardSandbox">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="saveSharedSandbox">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="getUsersToSyncFrom">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="copyClipboardFile">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="deleteClipboardFile">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="refreshClipboard">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="getCallerInfo">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="copyFile">
-            <package name="com.samsung.android.knox.containercore" seinfo="platform" />
-            <package name="com.samsung.knox.rcp.components" seinfo="platform" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.sec.knox.bluetooth" seinfo="platform" />
-            <package name="com.android.packageinstaller" seinfo="platform" />
-            <package name="com.google.android.packageinstaller" seinfo="default" />
-            <package name="com.sec.knox.foldercontainer" seinfo="platform" />
-            <package name="com.sec.knoxcts" seinfo="platform" />
-            <package name="com.sec.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.knox.securefolder" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.knoxautomation" seinfo="platform" />
-        </method>
-
-        <method name="moveFile">
-            <package name="com.samsung.knox.rcp.components" seinfo="platform" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.sec.knoxcts" seinfo="platform" />
-            <package name="com.sec.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.knoxautomation" seinfo="platform" />
-        </method>
-
-        <method name="getErrorMessage">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="isFileExist">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="handleMessage">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="2" />
-        </method>
-
-        <method name="handleShortcut">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="checkSAccount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="checkSAccountPassword">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="copyFiles">
-            <package name="com.samsung.knox.rcp.components" seinfo="platform" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.sec.knox.bluetooth" seinfo="platform" />
-            <package name="com.sec.knox.switcher" seinfo="platform" />
-            <package name="com.samsung.knox.securefolder" seinfo="platform" />
-        </method>
-
-        <method name="moveFiles">
-            <package name="com.samsung.knox.rcp.components" seinfo="platform" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.samsung.knox.securefolder" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.knoxautomation" seinfo="platform" />
-        </method>
-
-        <method name="moveFilesForApp">
-            <package name="com.sec.android.gallery3d" seinfo="platform" />
-            <package name="com.sec.android.app.music" seinfo="platform" />
-            <package name="com.sec.android.app.myfiles" seinfo="platform" />
-            <package name="com.samsung.everglades.video" seinfo="platform" />
-            <package name="com.samsung.android.video" seinfo="platform" />
-            <package name="com.samsung.video" seinfo="platform" />
-            <package name="com.samsung.android.onlinevideo" seinfo="platform" />
-            <package name="com.samsung.android.videolist" seinfo="platform" />
-            <package name="com.samsung.android.app.music.chn" seinfo="platform" />
-            <package name="com.samsung.android.app.notes" seinfo="platform" />
-            <package name="com.samsung.android.gear360manager" seinfo="platform" />
-            <package name="com.samsung.android.samsunggear360manager" seinfo="platform" />
-            <package name="com.samsung.android.gear360manager" seinfo="platform" />
-            <package name="com.samsung.android.gear360viewer" seinfo="platform" />
-            <package name="com.samsung.knox.securefolder" seinfo="platform" />
-            <package name="com.sec.android.app.voicenote" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts" seinfo="platform" />
-            <package name="com.samsung.android.knoxcts.pal.service" seinfo="platform" />
-            <package name="com.samsung.knoxautomation" seinfo="platform" />
-            <package name="com.samsung.sept.KNOX" seinfo="platform"/>
-        </method>
-
-        <method name="getFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="getFileInfo">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="copyChunks">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="cancelCopyChunks">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="cancel">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="registerProvider">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.samsung.knox.rcp.components" seinfo="platform" />
-            <package name="com.samsung.knox.rcp.components" seinfo="shared" />
-        </method>
-    </service>
-
-    <service name="PersonaFileManagerService">
-        <method name="createPartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="removePartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="mount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="unmount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="changeEncryptionKey">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="isEncrypted">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-    </service>
-
 
     <service name="PersonaPolicyManagerService">
         <method name="PersonaPolicyManagerService">
@@ -942,86 +321,6 @@
         </method>
 
         <method name="registerReceivers">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setPasswordLockPolicy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getPasswordLockPolicy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.android.settings" seinfo="shared" />
-            <package name="com.android.systemui" seinfo="platform" />
-            <package name="com.android.systemui" seinfo="shared" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="shared" />
-        </method>
-
-        <method name="setEncryptionStatus">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-            <package name="com.android.settings" seinfo="shared" />
-            <package name="com.sec.knox.securehandler" seinfo="shared" />
-        </method>
-
-        <method name="getEncryptionStatus">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setSecureKeystoreEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-            <package name="com.android.settings" seinfo="shared" />
-            <package name="com.sec.knox.securehandler" seinfo="shared" />
-        </method>
-
-        <method name="getSecureKeystoreEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setCameraModeChangeEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getCameraModeChangeEnabled">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -1048,323 +347,7 @@
             <package name="com.sec.knox.securehandler" seinfo="platform" />
         </method>
 
-        <method name="setDisableSwitchWidgetOnLockScreen">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getDisableSwitchWidgetOnLockScreen">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowCustomPersonaIcon">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowCustomPersonaIcon">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowCustomColorIdentification">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowCustomColorIdentification">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowContainerReset">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowContainerReset">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowShortCutCreation">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowShortCutCreation">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowDLNADataTransfer">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowDLNADataTransfer">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowPrint">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowPrint">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setModifyLockScreenTimeout">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getModifyLockScreenTimeout">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowAllShare">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowAllShare">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setGearSupportEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getGearSupportEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setPenWindowEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getPenWindowEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAirCommandEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAirCommandEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowUniversalCallerId">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowUniversalCallerId">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowImportFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowImportFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowExportFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowExportFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setAllowExportAndDeleteFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getAllowExportAndDeleteFiles">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setSwitchNotifEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getSwitchNotifEnabled">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.switcher" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
         <method name="getRCPDataPolicyForUser">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="getRCPNotificationPolicyForUser">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -1382,25 +365,7 @@
             <package name="com.sec.knox.securehandler" seinfo="platform" />
         </method>
 
-        <method name="getRCPNotificationPolicy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
         <method name="setRCPDataPolicy">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-            <package name="com.sec.knox.securehandler" seinfo="platform" />
-        </method>
-
-        <method name="setRCPNotificationPolicy">
             <seinfo value="release" />
             <seinfo value="media" />
             <seinfo value="platform" />
@@ -1417,115 +382,6 @@
             <seinfo value="platform" />
             <seinfo value="shared" />
             <package name="com.google.android.packageinstaller" seinfo="default" />
-            <agentType value="8" />
-        </method>
-
-        <method name="isReady">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="onDaemonConnected">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="onEvent">
-            <agentType value="8" />
-        </method>
-
-        <method name="mount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="unmount">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="changePassword">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="verifyPassword">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="createPartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="removePartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="resetPartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="createExtSdPartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="removeExtSdPartition">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="mountExtSd">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="unmountExtSd">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="isFileExist">
@@ -1533,12 +389,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="sendDLPCommand">
-            <seinfo value="platform" />
-            <agentType value="8" />
         </method>
 
         <method name="copy">
@@ -1547,7 +397,6 @@
             <seinfo value="platform" />
             <seinfo value="shared" />
             <package name="com.google.android.packageinstaller" seinfo="default" />
-            <agentType value="8" />
         </method>
 
         <method name="move">
@@ -1555,23 +404,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="copy_overload">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="move_overload">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="getFileInfo">
@@ -1579,7 +411,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="cancelCopyChunks">
@@ -1587,7 +418,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="copyChunks">
@@ -1595,7 +425,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="getFiles">
@@ -1603,7 +432,6 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
 
         <method name="deleteFile">
@@ -1611,92 +439,7 @@
             <seinfo value="media" />
             <seinfo value="platform" />
             <seinfo value="shared" />
-            <agentType value="8" />
         </method>
-
-        <method name="isMounted">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.google.android.packageinstaller" seinfo="default" />
-            <agentType value="8" />
-        </method>
-
-        <method name="changePermissionMigration">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-        </method>
-
-        <method name="changePermissionMigration">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="migration">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="syncFS">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="createEncPkgDir">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="removeEncPkgDir">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="createChamber">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-
-        <method name="removeChamber">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <agentType value="8" />
-        </method>
-    </service>
-
-
-    <service name="SEAMS">
-        <method name="changeAppDomain">
-            <package name="com.samsung.android.bbc.bbcagent" seinfo="platform" />
-        </method>
-
-        <method name="getSeinfo">
-            <package name="com.samsung.android.bbc.bbcagent" seinfo="platform" />
-        </method>    
     </service>
 
     <service name="KnoxMUMContainerPolicy">
@@ -1719,23 +462,6 @@
             <package name="com.android.settings" seinfo="platform" />
             <package name="com.samsung.knox.securefolder" seinfo="platform" />
         </method>
-
-        <method name="addSecureKeyPad">
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.samsung.android.knox.containerdesktop" seinfo="platform" />
-        </method>
-
-        <method name="removeSecureKeyPad">
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.samsung.android.knox.containerdesktop" seinfo="platform" />
-        </method>
-
-        <method name="getSecureKeyPad">
-            <package name="com.samsung.android.knox.containeragent" seinfo="platform" />
-            <package name="com.samsung.android.knox.containerdesktop" seinfo="platform" />
-            <package name="com.android.settings" seinfo="platform" />
-        </method>
-
         <!-- KNOX3.0_END -->
 
         <method name="removeContainer">
@@ -1759,16 +485,6 @@
         </method>
 
         <method name="cancelCreateContainer">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="onAdminAdded">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-
-        <method name="onAdminRemoved">
             <seinfo value="platform" />
             <seinfo value="shared" />
         </method>
@@ -1807,124 +523,10 @@
         </method>
     </service>
 
-    <service name="CardManagerService">
-        <method name="getVersion">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="container" />
-        </method>
-
-        <method name="getPin">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="container" />
-        </method>
-
-        <method name="connectCryptoService">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="container" />
-        </method>
-
-        <method name="disconnectCryptoService">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="container" />
-        </method>
-
-        <method name="getCryptoServiceSocket">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="container" />
-        </method>
-    </service>
-
-
-    <service name="tima">
-        <method name="ccmRegisterForDefaultCertificate">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.sec.enterprise.knox.cloudmdm.smdms" seinfo="platform" />
-        </method>
-    </service>
-
-    <service name="FirewallPolicy">
-        <method name="saveURLBlockedReport">
-            <package name="com.android.chrome" seinfo="untrusted" />
-            <package name="com.android.chrome" seinfo="default" />
-        </method>
-
-        <method name="getURLFilterEnabled">
-            <package name="com.android.chrome" seinfo="untrusted" />
-            <package name="com.android.chrome" seinfo="default" />
-        </method>
-
-        <method name="getURLFilterReportEnabled">
-            <package name="com.android.chrome" seinfo="untrusted" />
-            <package name="com.android.chrome" seinfo="default" />
-        </method>
-
-        <method name="getURLFilterList">
-            <package name="com.android.chrome" seinfo="untrusted" />
-            <package name="com.android.chrome" seinfo="default" />
-        </method>
-    </service>
-
-    <service name="CertificatePolicy">
-        <method name="notifyCertificateFailure">
-            <package name="com.android.chrome" seinfo="untrusted" />
-            <package name="com.android.chrome" seinfo="default" />
-        </method>
-    </service>
-
-    <service name="knox_ccm_policy">
-        <method name="getSlotIdForPackage">
-            <seinfo value="release" />
-            <seinfo value="media" />
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <seinfo value="umcjsagent" />
-        </method>
-
-        <method name="C_SignInit">
-            <package name="com.samsung.pasc" seinfo="release" />
-            <package name="com.f5.edge.client_ics" seinfo="untrusted" />
-            <package name="com.f5.edge.client_ics" seinfo="default" />
-            <package name="com.samsung.android.oneconnect" seinfo="platform" />
-        </method>
-    </service>
-
     <service name="knox_esecomm_policy">
         <method name="native">
             <package name="com.samsung.ucs.agent.ese" seinfo="platform" />
             <package name="com.samsung.ucs.agent.boot" seinfo="platform" />
-        </method>
-    </service>
-
-    <service name="knox_timakeystore_policy">
-        <method name="isTimaKeystoreEnabled">
-            <seinfo value="umcjsagent" />
-            <package name="com.samsung.klmsagent" seinfo="platform" />
-            <package name="com.sec.enterprise.knox.cloudmdm.smdms" seinfo="platform" />
-            <package name="com.sec.enterprise.knox.express" seinfo="platform" />
-            <package name="com.samsung.android.spayfw" seinfo="platform" />
-            <package name="com.samsung.android.spay" seinfo="platform" />
-            <package name="com.samsung.android.spaymini" seinfo="platform" />
-            <package name="com.samsung.ucm.baiplugin" seinfo="platform" />
-            <package name="com.samsung.android.oneconnect" seinfo="platform" />
-            <package name="com.samsung.android.knox.analytics.uploader" seinfo="platform" />
         </method>
     </service>
 
@@ -1936,90 +538,6 @@
         </method>
     </service>
 
-    <service name="SdpManagerService">
-        <method name="SdpHandler">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-            <package name="com.android.settings" seinfo="platform" />
-        </method>
-
-        <method name="isSensitiveColumn">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="addColumn">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onBoot">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onDeviceLocked">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onDeviceUnlocked">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onChangePassword">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onUserAdded">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onUserRemoved">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getState">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="isSDPEnabled">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="setSensitiveFileInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="setSensitiveDBInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getSensitiveFileInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getSensitiveDBInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="setSDPMigrating">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="isSdpMigrating">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="saveTokenIntoTrusted">
-            <package name="com.sec.android.app.sbrowser" seinfo="platform" />
-        </method>
-
-        <method name="deleteToeknFromTrusted">
-            <package name="com.sec.android.app.sbrowser" seinfo="platform" />
-        </method>
-
-        <method name="unlockViaTrusted">
-            <package name="com.sec.android.app.sbrowser" seinfo="platform" />
-        </method>
-    </service>
-
     <service name="SdpManagerImpl">
         <method name="SdpHandler">
             <seinfo value="platform" />
@@ -2027,62 +545,6 @@
             <package name="com.android.settings" seinfo="platform" />
         </method>
 
-        <method name="isSensitiveColumn">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="addColumn">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onBoot">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onDeviceLocked">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onDeviceUnlocked">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onChangePassword">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onUserAdded">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="onUserRemoved">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getState">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="isSDPEnabled">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="setSensitiveFileInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="setSensitiveDBInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getSensitiveFileInfo">
-            <seinfo value="platform" />
-        </method>
-
-        <method name="getSensitiveDBInfo">
-            <seinfo value="platform" />
-        </method>
-
         <method name="setSDPMigrating">
             <seinfo value="platform" />
         </method>
@@ -2101,13 +563,6 @@
 
         <method name="unlockViaTrusted">
             <package name="com.sec.android.app.sbrowser" seinfo="platform" />
-        </method>
-    </service>
-
-    <service name="SdpLogService">
-        <method name="enqPayload">
-            <seinfo value="platform" />
-            <seinfo value="aasa_platform" />
         </method>
     </service>
 
@@ -2122,6 +577,7 @@
         <package name="com.samsung.android.coldwalletservice" seinfo="platform" />
         <package name="com.samsung.android.digitalkey" seinfo="platform" />
         <package name="com.samsung.android.carkey" seinfo="platform" />
+        <package name="com.samsung.android.ssiframework" seinfo="platform" />
     </service>
 
 
@@ -2152,22 +608,29 @@
             <package name="com.samsung.android.certenrollservice.scep" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmp" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmc" seinfo="platform" />
+            <package name="com.samsung.android.knox.zt.framework" seinfo="platform" />
         </method>
 
         <method name="deleteCertificateInternal">
             <package name="com.samsung.android.certenrollservice.scep" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmp" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmc" seinfo="platform" />
+            <package name="com.samsung.android.knox.zt.framework" seinfo="platform" />
         </method>
 
         <method name="addPackagesToWhiteListInternal">
             <package name="com.samsung.android.certenrollservice.scep" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmp" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmc" seinfo="platform" />
+            <package name="com.samsung.android.knox.zt.framework" seinfo="platform" />
         </method>
     </service>
 
     <service name="CredentialManagerService">
+        <method name="configureWPCDARFlag">
+            <package name="com.samsung.android.knox.containercore" seinfo="platform" />
+        </method>
+
         <method name="notifyChangeToPlugin">
             <seinfo value="platform" />
         </method>
@@ -2176,6 +639,7 @@
             <package name="com.samsung.android.certenrollservice.scep" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmp" seinfo="platform" />
             <package name="com.samsung.android.certenrollservice.cmc" seinfo="platform" />
+            <package name="com.samsung.android.knox.zt.framework" seinfo="platform" />
         </method>
         
         <method name="delegateLoadTa">
@@ -2215,13 +679,6 @@
         </method>
     </service>
 
-    <service name="DLPManagerService">
-        <method name="DLPHandler">
-            <seinfo value="platform" />
-            <seinfo value="shared" />
-        </method>
-    </service>
-
     <service name="IcccManagerService">
         <method name="getDeviceStatus">
             <package name="com.samsung.iccctest" seinfo="platform"/>
@@ -2230,7 +687,12 @@
         <method name="setAttestationData">
             <package name="com.samsung.android.knox.attestation" seinfo="platform"/>
         </method>
-
+		
+		<method name="getBldpData">
+            <package name="com.samsung.android.knox.er" seinfo="platform"/>
+			<package name="com.samsung.iccctest" seinfo="platform"/>
+	    </method>
+		
         <method name="getDeviceInfo">
             <package name="com.samsung.iccctest" seinfo="platform"/>
             <package name="com.sec.android.soagent" seinfo="platform"/>

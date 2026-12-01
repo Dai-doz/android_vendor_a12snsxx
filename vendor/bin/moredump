@@ -48,7 +48,12 @@ fi
 mx_logger_dump.sh -d $moredump_dir -f || true
 
 ## Trigger Moredump itself
-moredump.bin $out_name.cmm -xml_path $xml_dir -log_strings $log_strings 2>/dev/null >/dev/null
+if grep -q -E -i "lassen|leman|nacho|neus|orange" /proc/driver/mxman_info/mx_release; then
+	moredump.bin $out_name.cmm -xml_path ${xml_dir} -log_strings ${log_strings} 2>/dev/null >/dev/null
+else
+	# p-series chip log_strings are in the FW image
+	moredump.bin $out_name.cmm -xml_path ${xml_dir} -firmware_binary ${base_dir}/${fw_var}${fw_suffix}.bin 2>/dev/null >/dev/null
+fi
 
 exit_code=$?
 

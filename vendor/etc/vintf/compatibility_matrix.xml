@@ -1,11 +1,9 @@
 <!--
     Input:
-        compatibility_matrix_api30.xml
-        device_compatibility_matrix.xml
-        device_compatibility_matrix.xml
-        vendor.samsung.frameworks.codecsolution-matrix.xml
+        device/samsung/erd3830/compatibility_matrix.xml
+        vendor/samsung/frameworks/interfaces/codecsolution/aidl/vendor.samsung.frameworks.codecsolution-matrix.xml
 -->
-<compatibility-matrix version="5.0" type="device">
+<compatibility-matrix version="8.0" type="device">
     <hal format="hidl" optional="true">
         <name>android.frameworks.displayservice</name>
         <version>1.0</version>
@@ -32,7 +30,7 @@
     </hal>
     <hal format="hidl" optional="true">
         <name>android.hardware.graphics.composer</name>
-        <version>2.1</version>
+        <version>2.4</version>
         <interface>
             <name>IComposer</name>
             <instance>vr</instance>
@@ -85,26 +83,7 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="hidl" optional="true">
-        <name>vendor.samsung.frameworks.security.dsms</name>
-        <version>1.0</version>
-        <interface>
-            <name>ISehDsms</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="true">
-        <name>vendor.samsung.frameworks.security.ucm.crypto</name>
-        <version>1.0</version>
-        <interface>
-            <name>ISehUcmKeystore</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <vendor-ndk>
-        <version>33</version>
-    </vendor-ndk>
     <system-sdk>
-        <version>30</version>
+        <version>35</version>
     </system-sdk>
 </compatibility-matrix>

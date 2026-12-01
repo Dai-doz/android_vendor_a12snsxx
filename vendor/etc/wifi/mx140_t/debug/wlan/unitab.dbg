@@ -361,8 +361,6 @@
 0 unifiMLMESTAKeepAliveFailure
 0 unifiMiscFeaturesActivated
 0 unifiAppendixVersions
-0 unifiIgmpGuardInterval
-0 unifiDTIMMultiplier
 0 unifiCSROnlyMIBShield
 0 unifiPrivateBbbTxFilterConfig
 0 unifiPrivateSWAGCFrontEndGain

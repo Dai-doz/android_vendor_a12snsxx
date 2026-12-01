@@ -27,7 +27,7 @@ on post-fs-data
     chown wifi wifi /dev/mx_0_r4_gdb
     chmod 0666 /dev/mx_0_r4_gdb
     chown wifi wifi /dev/mx_client_test_0
-    chmod 0666 /dev/mx_client_test_0	
+    chmod 0666 /dev/mx_client_test_0
     chown wifi wifi /dev/scsc_log_collector_0
     chmod 0666 /dev/scsc_log_collector_0
 
@@ -37,8 +37,8 @@ on post-fs-data
     chmod 0640 /sys/wifi/softap
     chown wifi wifi /sys/wifi/memdump
     chmod 0644 /sys/wifi/memdump
-	
-	# for WIFI TRP/TIS
+
+    # for WIFI TRP/TIS
     chown wifi wifi /data/vendor/conn/.psm.info
     chmod 0644 /data/vendor/conn/.psm.info
     chown wifi wifi /sys/wifi/pm
@@ -49,6 +49,19 @@ on post-fs-data
     chmod 0644 /data/vendor/conn/.ant.info
     chown wifi wifi /sys/wifi/ant
     chmod 0640 /sys/wifi/ant
+
+    # for DCXO CALDATA
+    chown wifi wifi /sys/wifi/wlbt_dcxo_caldata
+    chmod 0640 /sys/wifi/wlbt_dcxo_caldata
+    
+    chown wifi wifi /sys/wifi/feature
+    chmod 0640 /sys/wifi/feature
+    
+    chown wifi wifi /sys/wifi/mac_addr
+    chmod 0640 /sys/wifi/mac_addr
+    
+    chown wifi wifi /sys/wifi/dump_in_progress
+    chmod 0660 /sys/wifi/dump_in_progress
 
 on fs
 # scsc daemon
@@ -64,4 +77,3 @@ service wpal /vendor/bin/wpal
     class main
     user wifi
     group wifi inet log sdcard_rw misc
-

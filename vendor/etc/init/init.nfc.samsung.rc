@@ -18,6 +18,8 @@ on post-fs-data
 on boot
     write /sys/class/nfc_sec/pvdd "3"
 # NFC driver permission
+    chmod 0660 /dev/nxp-nci
+    chown nfc nfc /dev/nxp-nci
     chmod 0660 /dev/sec-nfc
     chown nfc nfc /dev/sec-nfc
     chmod 0660 /dev/p3

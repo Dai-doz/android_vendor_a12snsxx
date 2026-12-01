@@ -1,4 +1,226 @@
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/gen/namespace_checked/vendor/samsung/system/sepolicy/samsung/property_contexts"
+#line 1 "system/sepolicy/flagging/flagging_macros"
+####################################
+# is_flag_enabled(flag, rules)
+# SELinux rules which apply only if given feature is turned on
+
+
+####################################
+# is_flag_disabled(flag, rules)
+# SELinux rules which apply only if given feature is turned off
+
+
+####################################
+# starting_at_board_api(api_level, rules)
+#
+# This macro conditionally exposes SELinux rules within system/sepolicy/public,
+# ensuring they are available to vendors only when the board API level is at or
+# above the specified 'api_level'.
+#
+# * Platform sepolicy: Rules are always enabled, regardless of API level.
+# * Vendor sepolicy: Rules are enabled only when the board API level meets or
+#                    exceeds the value provided in 'api_level'.
+#
+# Apply this macro to public types and attributes (in system/sepolicy/public) to
+# restrict vendor access based on board API level.
+
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/a14/newline"
+
+#line 1 "device/samsung/sepolicy/common/property_contexts"
+# for cbd
+persist.vendor.cbd.              u:object_r:vendor_rild_prop:s0
+vendor.cbd.                      u:object_r:vendor_rild_prop:s0
+
+# for camera hal
+persist.vendor.sys.camera.       u:object_r:vendor_camera_prop:s0
+persist.vendor.hifills.          u:object_r:vendor_camera_prop:s0
+persist.vendor.dualCam.          u:object_r:vendor_camera_prop:s0
+persist.vendor.camera.           u:object_r:vendor_camera_prop:s0
+vendor.hal.camera.               u:object_r:vendor_camera_prop:s0
+
+# more vendor properties
+ro.vendor.ddk.set.afbc              u:object_r:vendor_default_prop:s0
+ro.vendor.wfdsupport              u:object_r:vendor_default_prop:s0
+ro.vendor.cscsupported  u:object_r:vendor_default_prop:s0
+vendor.sys.mobicoredaemon.enable  u:object_r:vendor_mobicoredaemon_prop:s0
+
+# for iwlan
+vendor.charon.                   u:object_r:vendor_ims_prop:s0
+vendor.pktrouter                 u:object_r:vendor_ims_prop:s0
+
+vendor.wlbtd.tar_files_per_trigger	u:object_r:vendor_wlbtd_prop:s0
+vendor.wlbtd.version			u:object_r:vendor_wlbtd_prop:s0
+vendor.wlbtd.board_id			u:object_r:vendor_wlbtd_prop:s0
+
+# for gnss
+persist.vendor.gnsslog.              u:object_r:vendor_gnss_prop:s0
+vendor.exynos.gnsslog                u:object_r:vendor_gnss_prop:s0
+
+# for eden
+ro.vendor.eden.devices                 u:object_r:vendor_eden_prop:s0
+ro.vendor.eden.npu.version.path        u:object_r:vendor_eden_prop:s0
+# for ENN
+vendor.property.for.exynos.nn          u:object_r:vendor_enn_prop:s0
+
+# vendor default
+vendor.config.               u:object_r:vendor_config_default_prop:s0
+ro.vendor.config.            u:object_r:vendor_ro_config_default_prop:s0
+persist.vendor.config.       u:object_r:vendor_persist_config_default_prop:s0
+vendor.sys.                  u:object_r:vendor_sys_default_prop:s0
+ro.vendor.sys.               u:object_r:vendor_ro_sys_default_prop:s0
+persist.vendor.sys.          u:object_r:vendor_persist_sys_default_prop:s0
+
+# for c2 codec
+vendor.debug.c2.level    u:object_r:vendor_default_prop:s0
+
+vendor.hwc.exynos.           u:object_r:vendor_default_prop:s0
+
+# for usb
+persist.vendor.usb.	u:object_r:vendor_usb_config_prop:s0
+vendor.usb.		u:object_r:vendor_usb_config_prop:s0
+
+## wlbt cnntlogger
+persist.vendor.wlbtlog.      u:object_r:vendor_wland_prop:s0
+vendor.wlbtlog.              u:object_r:vendor_wland_prop:s0
+vendor.sdcard.path.log       u:object_r:vendor_wland_prop:s0
+## wlbt cnntlogger
+
+## wtasd
+vendor.wtasd.              u:object_r:vendor_wtasd_prop:s0
+
+## HWC
+vendor.hwc.display.         u:object_r:vendor_hwc_prop:s0
+
+# EPIC
+vendor.epic.		u:object_r:vendor_epic_prop:s0
+
+# for insmod_sh
+vendor.system_dlkm.modules.ready	u:object_r:vendor_device_prop:s0
+vendor.vendor_dlkm.modules.ready	u:object_r:vendor_device_prop:s0
+vendor.common.modules.ready		u:object_r:vendor_device_prop:s0
+vendor.device.modules.ready		u:object_r:vendor_device_prop:s0
+
+# Property set by Trustonic Daemon to indicate TEE is ready
+ro.vendor.trustonic.ready u:object_r:vendor_trustonic_prop:s0 exact bool
+
+# for dmd
+persist.vendor.sys.dm.                     u:object_r:vendor_diag_prop:s0
+persist.vendor.sys.diag.                   u:object_r:vendor_diag_prop:s0
+vendor.sys.dmd.                            u:object_r:vendor_diag_prop:s0
+vendor.sys.diag.                           u:object_r:vendor_diag_prop:s0
+persist.vendor.sys.autolog.size.           u:object_r:vendor_diag_prop:s0
+persist.vendor.config.diag_host_vdbg       u:object_r:vendor_diag_prop:s0
+persist.vendor.config.dm_server_port       u:object_r:vendor_diag_prop:s0
+persist.vendor.config.tcp.port.disable     u:object_r:vendor_diag_prop:s0
+persist.vendor.config.diag_modem_vdbg      u:object_r:vendor_diag_prop:s0
+persist.vendor.config.diag_raw_dump        u:object_r:vendor_diag_prop:s0
+persist.vendor.config.sdm_local_header     u:object_r:vendor_diag_prop:s0
+persist.vendor.config.sdm_type2            u:object_r:vendor_diag_prop:s0
+persist.vendor.config.dm.autostart         u:object_r:vendor_diag_prop:s0
+persist.vendor.config.vdbg                 u:object_r:vendor_diag_prop:s0
+# for slog
+vendor.sys.silentlog.                      u:object_r:vendor_slog_prop:s0
+vendor.sys.exynos.slog.                    u:object_r:vendor_slog_prop:s0
+persist.vendor.sys.silentlog               u:object_r:vendor_slog_prop:s0
+
+# EGL config properties
+#
+# The Mali™ DDK reads these properties to determine which EGLConfig configuration to enable
+# and how to initialize some of their attributes.
+#
+# r8_g8_b8_a8_32bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r8_g8_b8_a0_32bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r8_g8_b8_a0_24bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r5_g6_b5_a0_16bit_fixed
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r10_g10_b10_a2_32bit_fixed
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r16_g16_b16_a16_64bit_float
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# r8_g8_b8_a0_24bit_yuv_special (implicitly recordable)
+# ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+# ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.framebuffer_target u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+# yuyv
+ro.vendor.arm.egl.configs.yuyv.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.yuyv.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.yuyv.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# nv12
+ro.vendor.arm.egl.configs.nv12.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.nv12.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.nv12.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# nv21
+ro.vendor.arm.egl.configs.nv21.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.nv21.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.nv21.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# nv16
+ro.vendor.arm.egl.configs.nv16.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.nv16.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.nv16.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# yuv420
+ro.vendor.arm.egl.configs.yuv420.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.yuv420.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.yuv420.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# yvu420
+ro.vendor.arm.egl.configs.yvu420.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.yvu420.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.yvu420.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# y410
+ro.vendor.arm.egl.configs.y410.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.y410.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.y410.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# y210
+ro.vendor.arm.egl.configs.y210.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.y210.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.y210.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# y0l2
+ro.vendor.arm.egl.configs.y0l2.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.y0l2.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.y0l2.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# p210
+ro.vendor.arm.egl.configs.p210.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.p210.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.p210.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# p010
+ro.vendor.arm.egl.configs.p010.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.p010.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.p010.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+# q410
+ro.vendor.arm.egl.configs.q410.hal_format u:object_r:vendor_arm_egl_configs_prop:s0 exact int
+ro.vendor.arm.egl.configs.q410.recordable u:object_r:vendor_arm_egl_configs_prop:s0 exact bool
+ro.vendor.arm.egl.configs.q410.dataspaces_to_exclude u:object_r:vendor_arm_egl_configs_prop:s0 exact string
+
+#
+# Usage properties for the Arm reference Gralloc
+#
+# The Mali™ DDK reads these properties to obtain information about the values of the vendor
+# usage bits. These vendor usage bits have the type BufferUsage defined in the AOSP file
+# hardware/interfaces/graphics/common/1.0/types.hal. The values can be passed to
+# the allocate function from the Android IAllocator interface.
+#
+ro.vendor.arm.gralloc. u:object_r:vendor_arm_gralloc_prop:s0 prefix
+
+# Mali GPU driver configuration and debug options
+#
+# These properties are used for GPU driver configuration and debugging.
+#
+vendor.mali. u:object_r:vendor_arm_runtime_option_prop:s0 prefix
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/a14/newline"
+
+#line 1 "vendor/samsung/system/sepolicy/samsung/property_contexts"
 #_VENDOR_OR_ODM_NAMESPACES = [ 
 #             "ctl.odm.", 
 #             "ctl.vendor.", 
@@ -179,92 +401,46 @@ vendor.camera.ppp.              u:object_r:vendor_camera_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-8999
 vendor.bluetooth_slimbus_fail				u:object_r:vendor_bluetooth_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/gen/namespace_checked/device/samsung/sepolicy/common/property_contexts"
-# for cbd
-persist.vendor.cbd.              u:object_r:vendor_rild_prop:s0
-vendor.cbd.                      u:object_r:vendor_rild_prop:s0
 
-# for camera hal
-persist.vendor.sys.camera.       u:object_r:vendor_camera_prop:s0
-persist.vendor.hifills.          u:object_r:vendor_camera_prop:s0
-persist.vendor.dualCam.          u:object_r:vendor_camera_prop:s0
-persist.vendor.camera.           u:object_r:vendor_camera_prop:s0
-vendor.hal.camera.               u:object_r:vendor_camera_prop:s0
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-9836
+ro.vendor.uwb.feature.chipname                 u:object_r:vendor_uwb_feature_prop:s0
 
-# more vendor properties
-ro.vendor.ddk.set.afbc              u:object_r:vendor_default_prop:s0
-ro.vendor.wfdsupport              u:object_r:vendor_default_prop:s0
-ro.vendor.cscsupported  u:object_r:vendor_default_prop:s0
-vendor.sys.mobicoredaemon.enable  u:object_r:vendor_mobicoredaemon_prop:s0
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-9588
+persist.vendor.service.bdroid				u:object_r:vendor_bdroid_service_prop:s0
+persist.vendor.qcom.bluetooth.soc			u:object_r:vendor_bluetooth_prop:s0
 
-# for iwlan
-vendor.charon.                   u:object_r:vendor_ims_prop:s0
-vendor.pktrouter                 u:object_r:vendor_ims_prop:s0
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-9919
+odm.system.all.modules.ready						        u:object_r:vendor_all_modules_ready_prop:s0
 
-vendor.wlbtd.tar_files_per_trigger	u:object_r:vendor_wlbtd_prop:s0
-vendor.wlbtd.version			u:object_r:vendor_wlbtd_prop:s0
-vendor.wlbtd.board_id			u:object_r:vendor_wlbtd_prop:s0
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-10323
+vendor.sysinput.state                                       u:object_r:vendor_input_state_prop:s0
 
-# for gnss
-persist.vendor.gnsslog.              u:object_r:vendor_gnss_prop:s0
-vendor.exynos.gnsslog                u:object_r:vendor_gnss_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11125
+vendor.display.enable_brightness_drm_prop                                       u:object_r:vendor_display_brightness_prop:s0
 
-# for eden
-ro.vendor.eden.devices                 u:object_r:vendor_eden_prop:s0
-ro.vendor.eden.npu.version.path        u:object_r:vendor_eden_prop:s0
-# for ENN
-vendor.property.for.exynos.nn          u:object_r:vendor_enn_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11567
+vendor.display.enable_brightness_drm_prop_in_super_hdr                                       u:object_r:vendor_display_brightness_prop:s0
 
-# vendor default
-vendor.config.               u:object_r:vendor_config_default_prop:s0
-ro.vendor.config.            u:object_r:vendor_ro_config_default_prop:s0
-persist.vendor.config.       u:object_r:vendor_persist_config_default_prop:s0
-vendor.sys.                  u:object_r:vendor_sys_default_prop:s0
-ro.vendor.sys.               u:object_r:vendor_ro_sys_default_prop:s0
-persist.vendor.sys.          u:object_r:vendor_persist_sys_default_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11083 /SEANDROID-11389 /SEANDROID-11666
+ro.vendor.skeymast.distname                  u:object_r:vendor_skeymast_prop:s0
 
-# for c2 codec
-vendor.debug.c2.level    u:object_r:vendor_default_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11720
+persist.vendor.tiantong.hash					u:object_r:vendor_tiantong_hash_prop:s0 
 
-vendor.hwc.exynos.           u:object_r:vendor_default_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11766/11845
+vendor.ssr.update.trigger                          u:object_r:vendor_ssr_update_prop:s0
 
-# for usb
-persist.vendor.usb.	u:object_r:vendor_usb_config_prop:s0
-vendor.usb.		u:object_r:vendor_usb_config_prop:s0
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11858
+vendor.sensorfirmware_index                          u:object_r:vendor_sensor_prop:s0
 
-## wlbt cnntlogger
-persist.vendor.wlbtlog.      u:object_r:vendor_wland_prop:s0
-vendor.wlbtlog.              u:object_r:vendor_wland_prop:s0
-vendor.sdcard.path.log       u:object_r:vendor_wland_prop:s0
-## wlbt cnntlogger
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-12220
+ro.vendor.fs.ddp.super_reserved_mb						u:object_r:vendor_super_reserved_prop:s0
 
-## HWC
-vendor.hwc.display.         u:object_r:vendor_hwc_prop:s0
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-10266
+vendor.TEEGRIS.                             u:object_r:vendor_teegris_prop:s0
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/a14/newline"
 
-# EPIC
-vendor.epic.		u:object_r:vendor_epic_prop:s0
-
-# for dmd
-persist.vendor.sys.dm.                     u:object_r:vendor_diag_prop:s0
-persist.vendor.sys.diag.                   u:object_r:vendor_diag_prop:s0
-vendor.sys.dmd.                            u:object_r:vendor_diag_prop:s0
-vendor.sys.diag.                           u:object_r:vendor_diag_prop:s0
-persist.vendor.sys.autolog.size.           u:object_r:vendor_diag_prop:s0
-persist.vendor.config.diag_host_vdbg       u:object_r:vendor_diag_prop:s0
-persist.vendor.config.dm_server_port       u:object_r:vendor_diag_prop:s0
-persist.vendor.config.tcp.port.disable     u:object_r:vendor_diag_prop:s0
-persist.vendor.config.diag_modem_vdbg      u:object_r:vendor_diag_prop:s0
-persist.vendor.config.diag_raw_dump        u:object_r:vendor_diag_prop:s0
-persist.vendor.config.sdm_local_header     u:object_r:vendor_diag_prop:s0
-persist.vendor.config.sdm_type2            u:object_r:vendor_diag_prop:s0
-persist.vendor.config.dm.autostart         u:object_r:vendor_diag_prop:s0
-persist.vendor.config.vdbg                 u:object_r:vendor_diag_prop:s0
-
-# for slog
-vendor.sys.silentlog.                      u:object_r:vendor_slog_prop:s0
-vendor.sys.exynos.slog.                    u:object_r:vendor_slog_prop:s0
-persist.vendor.sys.silentlog               u:object_r:vendor_slog_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/gen/namespace_checked/vendor/samsung/system/sepolicy/BSP/slsi/common/property_contexts"
+#line 1 "vendor/samsung/system/sepolicy/BSP/slsi/common/property_contexts"
 ##########################
 # property service keys
 #
@@ -274,9 +450,6 @@ vendor.cbd.rfs_check_done                   u:object_r:vendor_rild_prop:s0
 
 # http://mobilerndhub.sec.samsung.net/hub/site/seandroid/board/P_review_request/view/23443555
 #vendor.cbd.                                 u:object_r:vendor_cbd_prop:s0
-
-# http://mobilerndhub.sec.samsung.net/hub/site/seandroid/board/P_review_request/view/23402289
-vendor.TEEGRIS.                             u:object_r:vendor_teegris_prop:s0
 
 # http://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-2351
 vendor.wlan.driver.version       u:object_r:vendor_wifi_version:s0
@@ -288,7 +461,7 @@ vendor.teegris.							u:object_r:vendor_teegris_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-5033
 # for vendor second stage module loading ended prop 
-vendor.device.modules.ready      u:object_r:vendor_device_prop:s0
+#SEC_MOVED: vendor.device.modules.ready      u:object_r:vendor_device_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-5102
 vendor.wlan.ramdump_mode  						u:object_r:vendor_wifi_ramdump_prop:s0
@@ -300,7 +473,22 @@ vendor.audio.              u:object_r:vendor_audio_prop:s0
 ro.vendor.wifi.sap.interface       u:object_r:vendor_wifi_prop:s0
 ro.vendor.wifi.sap.concurrent.iface 			u:object_r:vendor_wifi_prop:s0
 
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/gen/namespace_checked/system/sepolicy/reqd_mask/property_contexts"
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-9935
+vendor.wlan.driver.sysnode       u:object_r:vendor_wifi_version:s0
+
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-10134
+vendor.property.for.exynos.nn.trace.on        u:object_r:vendor_enn_prop:s0
+
+# https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-10637
+vendor.ril.done_minidump        u:object_r:vendor_rild_prop:s0
+
+# https://jira-mx.sec.samsung.net/browse/SEANDROID-11932
+vendor.sched_pelt_multiplier	                    u:object_r:vendor_sched_prop:s0
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/a14/newline"
+
+#line 1 "system/sepolicy/reqd_mask/property_contexts"
 # empty property_contexts file - this file is used to generate an empty
 # non-platform property context for devices without any property_contexts
 # customizations.
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/a14/newline"
+

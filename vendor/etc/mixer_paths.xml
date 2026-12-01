@@ -116,6 +116,9 @@
 	<ctl name="ABOX BD_SRCCOM5_A" value="None" />
 	<ctl name="ABOX BD_SRCCOM6_A" value="None" />
 
+	<!-- AVC Mute Enable -->
+	<ctl name="AVC Mute Enable" value="1" />
+
 	<!-- EXTERNAL MCD Solution components connection initialized -->
 	<ctl name="ABOX MCD_TXSE1_A" value="None" />
 	<ctl name="ABOX MCD_TXSE2_A" value="None" />
@@ -137,11 +140,9 @@
 	<ctl name="MIC3 MIC3 On" value="0" />
 	<ctl name="ADCL Mixer MIC3L Switch" value="0" />
 	<ctl name="ADCR Mixer MIC3R Switch" value="0" />
-	<ctl name="MIC3 MIC3 On" value="0" />
 	<ctl name="ADC Left Gain" value="0" />
 	<ctl name="ADC Right Gain" value="0" />
 
-	<!-- amp default off -->
 	<ctl name="Speaker Mute Switch(1:muted_0:un)" value="1" />
 
 	<!-- Common A-Box RX Path configurations -->
@@ -588,7 +589,7 @@
 		<ctl name="MIC1 MIC1 On" value="1" />
 		<ctl name="MIC2 MIC2 On" value="1" />
 	</path>
-	
+
 	<path name="dev-dual-invert-mic">
 		<ctl name="INP_SEL_L" value="AMIC_R ADC_L" />
 		<ctl name="INP_SEL_R" value="AMIC_L ADC_R" />
@@ -894,6 +895,7 @@
 		<path name="route-vssbridge-to-callrec" />
 		<path name="media-headset" />
 		<path name="route-vpcmoutdai4-to-bdsrccom4_b" />
+		<ctl name="AVC Mute Enable" value="0" />
 		<ctl name="ABOX Sound Type" value="HEADSET" />
 	</path>
 

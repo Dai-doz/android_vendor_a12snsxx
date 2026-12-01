@@ -1,8 +1,4 @@
 on fs
-	chmod 0770 /spu/sensorhub
-	chmod 0660 /spu/sensorhub/shub_spu.bin
-	chown root system /spu/sensorhub
-	chown root system /spu/sensorhub/shub_spu.bin
 	write /sys/class/sensors/ssp_sensor/fs_ready 1
 
 on post-fs
@@ -53,6 +49,8 @@ on post-fs
 	chown system radio /sys/class/sensors/light_sensor/light_cal
 	chown system radio /sys/class/sensors/light_sensor/fac_fstate
 	chown system radio /sys/class/sensors/light_sensor/trim_check
+	chown system radio /sys/class/sensors/light_sensor/fifo_data
+	chown system radio /sys/class/sensors/light_sensor/hall_ic
 
 # Proximity
 	chown system radio /sys/class/sensors/proximity_sensor/state

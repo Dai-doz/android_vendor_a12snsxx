@@ -1,4 +1,3 @@
-vendor_send_help_msg::5003:
 vendor_cmhservice::5004:
 vendor_bcmgr::5006:
 vendor_samsungcloud::5009:
@@ -10,10 +9,12 @@ vendor_ipsgeofence::5022:
 vendor_networkdiagnostic::5023:
 vendor_mdxkit::5025:
 vendor_sharelive::5026:
+vendor_dsms::5031:
 vendor_secdir::5050:
 vendor_knoxcore::5250:
 vendor_spass::5278:
 vendor_remotedisplay::5386:
+vendor_ker::5554:
 vendor_audit::5555:
 vendor_flush_group::5666:
 vendor_system_reserved_storage::5678:

@@ -14,6 +14,10 @@ on post-fs-data
     chown wifi wifi /data/vendor/conn/.ant.info
     chmod 0640 /data/vendor/conn/.ant.info
 
+    # for DCXO CALDATA
+    chown wifi wifi /sys/wifi/wlbt_dcxo_caldata
+    chmod 0640 /sys/wifi/wlbt_dcxo_caldata
+	
     # for WIFI Version
     chown wifi wifi /data/vendor/conn/.wifiver.info
     chmod 0644 /data/vendor/conn/.wifiver.info
@@ -27,8 +31,6 @@ on post-fs-data
     # for WIFI hotspot
     chown wifi wifi /data/vendor/conn/.softap.info
     chmod 0644 /data/vendor/conn/.softap.info
-    chown system wifi /vendor/etc/wifi/indoorchannel.info
-    chmod 0664 /vendor/etc/wifi/indoorchannel.info
 
     # for updating the supported feature
     chown wifi wifi /data/vendor/conn/.feature.info
@@ -49,6 +51,13 @@ on post-fs-data
     chmod 0660 /sys/wifi/dump_in_progress
 
     start macloader
+
+on property:ro.boot.debug_level=0x4f4c
+    setprop persist.log.tag.ApfFilter UNKNOWN
+on property:ro.boot.debug_level=0x494d
+    setprop persist.log.tag.ApfFilter DEBUG
+on property:ro.boot.debug_level=0x4948
+    setprop persist.log.tag.ApfFilter DEBUG
 
 on boot
     setprop wifi.interface wlan0

@@ -361,8 +361,6 @@ z  unifiFrameResponseNdmTimeOut
 z  unifiMLMESTAKeepAliveFailure
 z  unifiMiscFeaturesActivated
 z  unifiAppendixVersions
-z  unifiIgmpGuardInterval
-z  unifiDTIMMultiplier
 z  unifiCSROnlyMIBShield
 z  unifiPrivateBbbTxFilterConfig
 z  unifiPrivateSWAGCFrontEndGain

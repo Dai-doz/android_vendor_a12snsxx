@@ -108,7 +108,7 @@
       "Name": "KERNEL_APP_START_NOTIFY",
       "ID" : "0x60010000",
       "Handler" : "sysfs",
-      "BoostPath" : "/sys/kernel/mm/vmscan/am_app_launch",
+      "BoostPath" : "/sys/kernel/sec_mm/am_app_launch",
       "Priority" : "high",
       "DefaultValue": "0",
       "Values": [
@@ -814,10 +814,6 @@
             "Value" : "90#"
         },
         {
-            "Resource" : "DDRMaxFreq",
-            "Value" : "100#"
-        },
-        {
             "Resource" : "KERNEL_APP_START_NOTIFY",
             "Value" : "1"
         }
@@ -1115,7 +1111,7 @@
             "Value" : "1100000"
         },
         {
-            "Resource" : "DDRMinFreq",
+            "Resource" : "MIFMinFreq",
             "Value" : "50#"
         },
         {
@@ -1151,6 +1147,33 @@
         }
       ]
     },
+    {
+      "Hint": "POWER_HINT_FIXED_PERFORMANCE",
+      "ID": "2003",
+      "Duration": "-1",
+      "ResoureList": [
+        {
+          "Resource": "CPUMaxFreq",
+          "Value": "60%"
+        },
+        {
+          "Resource": "CPUMinFreq",
+          "Value": "60%"
+        },
+        {
+          "Resource": "OverLimit",
+          "Value": "0%"
+        },
+        {
+          "Resource": "GPUMaxFreq",
+          "Value": "40%"
+        },
+        {
+          "Resource": "GPUMinFreq",
+          "Value": "40%"
+        }
+      ]
+    },    
     {
       "Hint": "HEIC_CAPTURE",
       "ID": "2100",
@@ -1610,7 +1633,7 @@
         }
       ]
     },
-	{
+    {
       "Hint": "LOW_HEAT_MODE_HINT",
       "ID" : "900",
       "Duration": "-1",

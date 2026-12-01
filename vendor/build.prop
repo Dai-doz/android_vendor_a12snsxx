@@ -3,69 +3,194 @@
 # These properties identify this partition image.
 ####################################
 ro.product.vendor.brand=samsung
-ro.product.vendor.device=r11s
+ro.product.vendor.device=a14
 ro.product.vendor.manufacturer=samsung
-ro.product.vendor.model=SM-S711B
-ro.product.vendor.name=r11sxxx
+ro.product.vendor.model=SM-A145F
+ro.product.vendor.name=a14nsxx
 ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
 ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
 ro.vendor.product.cpu.abilist64=arm64-v8a
-ro.vendor.qb.id=79056552
-ro.vendor.build.date=Thu Apr  4 09:16:22 +07 2024
-ro.vendor.build.date.utc=1712196982
-ro.vendor.build.fingerprint=samsung/r11sxxx/r11s:12/SP1A.210812.016/S711BXXS2CXD1:user/release-keys
-ro.vendor.build.id=SP1A.210812.016
+ro.vendor.qb.id=110569187
+ro.vendor.build.date=Fri Jun  5 15:55:43 KST 2026
+ro.vendor.build.date.utc=1780642543
+ro.vendor.build.fingerprint=samsung/a14nsxx/a14:15/AP3A.240905.015.A2/A145FXXSEDZF2:user/release-keys
+ro.vendor.build.id=AP3A.240905.015.A2
 ro.vendor.build.tags=release-keys
 ro.vendor.build.type=user
-ro.vendor.build.version.incremental=S711BXXS2CXD1
-ro.vendor.build.version.release=13
-ro.vendor.build.version.release_or_codename=13
-ro.vendor.build.version.sdk=33
+ro.vendor.build.version.incremental=A145FXXSEDZF2
+ro.vendor.build.version.release=15
+ro.vendor.build.version.release_or_codename=15
+ro.vendor.build.version.sdk=35
 ####################################
-# from device/samsung/universal3830/vendor.prop
+# from device/samsung/erd3830/vendor.prop
 ####################################
 #
 # vendor.prop for universal3830
 #
 ro.soc.manufacturer=Samsung
-ro.soc.model=Exynos 9611
+ro.soc.model=Exynos 850
 ####################################
-# from out/target/product/a51/obj/ETC/android_info_prop_intermediates/android_info.prop
+# from device/samsung/erd3830/arm.gralloc.usage.prop
+####################################
+# Copyright (C) 2021 Arm Limited.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#       http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# Usage properties for Gralloc
+#
+# No AFBC Vendor usage bit
+ro.vendor.arm.gralloc.no_afbc_usage_flags=0x20000000
+ro.vendor.arm.gralloc.no_afbc_usage_mask=0x60000000
+# Force Back Buffer Vendor usage bit
+ro.vendor.arm.gralloc.force_back_buffer_usage_flags=0x40000000000000
+ro.vendor.arm.gralloc.force_back_buffer_usage_mask=0x40000000000000
+# Shared Access Vendor usage bit
+ro.vendor.arm.gralloc.shared_access_usage_flags=0x10000000
+ro.vendor.arm.gralloc.shared_access_usage_mask=0x50000000
+# RGBA AFRC Vendor usage bits               16B        24B        32B
+ro.vendor.arm.gralloc.afrc_rgba_usage_flags=0x50000000,0x60000000,0x40000000
+ro.vendor.arm.gralloc.afrc_rgba_usage_mask=0x70000000
+# YUV AFRC Vendor usage bits                16B        24B        32B
+ro.vendor.arm.gralloc.afrc_luma_usage_flags=0x50000000,0x60000000,0x40000000
+ro.vendor.arm.gralloc.afrc_luma_usage_mask=0x70000000
+ro.vendor.arm.gralloc.afrc_chroma_usage_flags=0x100000000000000,0x80000000000000,0x180000000000000
+ro.vendor.arm.gralloc.afrc_chroma_usage_mask=0x180000000000000
+####################################
+# from device/samsung/erd3830/arm.egl.config.prop
+####################################
+# Copyright (C) 2022-2023 Arm Limited.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#       http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# EGL config properties
+#
+#
+# RGB configs
+#
+# r8_g8_b8_a8_32bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.hal_format=0x1
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.recordable=true
+ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.framebuffer_target=true
+# r8_g8_b8_a0_32bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.hal_format=0x2
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.recordable=false
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.framebuffer_target=false
+# r8_g8_b8_a0_24bit_fixed
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.hal_format=0x0
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.recordable=false
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.framebuffer_target=false
+# r5_g6_b5_a0_16bit_fixed
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.hal_format=0x4
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.recordable=false
+ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.framebuffer_target=true
+# r10_g10_b10_a2_32bit_fixed
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.hal_format=0x2b
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.recordable=false
+ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.framebuffer_target=false
+# r16_g16_b16_a16_64bit_float
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.hal_format=0x16
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.recordable=false
+ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.framebuffer_target=false
+# r8_g8_b8_a0_24bit_yuv_special (implicitly recordable)
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.hal_format=0x23
+ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.framebuffer_target=false
+#
+# YUV configs
+#
+# yuyv
+ro.vendor.arm.egl.configs.yuyv.hal_format=0x102
+ro.vendor.arm.egl.configs.yuyv.recordable=true
+# nv12
+ro.vendor.arm.egl.configs.nv12.hal_format=0x100
+ro.vendor.arm.egl.configs.nv12.recordable=true
+# nv21
+ro.vendor.arm.egl.configs.nv21.hal_format=0x101
+ro.vendor.arm.egl.configs.nv21.recordable=true
+# nv16
+ro.vendor.arm.egl.configs.nv16.hal_format=0x10
+ro.vendor.arm.egl.configs.nv16.recordable=true
+# yuv420
+ro.vendor.arm.egl.configs.yuv420.hal_format=0x108
+ro.vendor.arm.egl.configs.yuv420.recordable=true
+# yvu420
+ro.vendor.arm.egl.configs.yvu420.hal_format=0x10e
+ro.vendor.arm.egl.configs.yvu420.recordable=true
+# y410
+ro.vendor.arm.egl.configs.y410.hal_format=0x107
+ro.vendor.arm.egl.configs.y410.recordable=true
+# y210
+ro.vendor.arm.egl.configs.y210.hal_format=0x106
+ro.vendor.arm.egl.configs.y210.recordable=true
+# y0l2
+ro.vendor.arm.egl.configs.y0l2.hal_format=0x103
+ro.vendor.arm.egl.configs.y0l2.recordable=true
+# p210
+ro.vendor.arm.egl.configs.p210.hal_format=0x105
+ro.vendor.arm.egl.configs.p210.recordable=true
+# p010
+ro.vendor.arm.egl.configs.p010.hal_format=0x104
+ro.vendor.arm.egl.configs.p010.recordable=true
+# q410
+ro.vendor.arm.egl.configs.q410.hal_format=0x10a
+ro.vendor.arm.egl.configs.q410.recordable=true
+####################################
+# from out/target/product/a14/obj/ETC/android_info_prop_intermediates/android_info.prop
 ####################################
 ####################################
 # from variable ADDITIONAL_VENDOR_PROPERTIES
 ####################################
-ro.vndk.version=33
 ro.bionic.arch=arm64
 ro.bionic.cpu_variant=generic
 ro.bionic.2nd_arch=arm
-ro.bionic.2nd_cpu_variant=cortex-a15
+ro.bionic.2nd_cpu_variant=cortex-a53
 persist.sys.dalvik.vm.lib.2=libart.so
 dalvik.vm.isa.arm64.variant=generic
 dalvik.vm.isa.arm64.features=default
-dalvik.vm.isa.arm.variant=cortex-a15
+dalvik.vm.isa.arm.variant=cortex-a53
 dalvik.vm.isa.arm.features=default
 ro.boot.dynamic_partitions=true
-ro.product.first_api_level=29
-ro.vendor.build.security_patch=
-ro.board.platform=universal9611
-ro.hwui.use_vulkan=
-ro.product.board=exynos9611
+ro.product.first_api_level=33
+ro.board.api_level=202404
+ro.board.api_frozen=true
+ro.vendor.build.security_patch=2026-05-05
+ro.product.board=exynos3830
+ro.board.platform=erd3830
+ro.hwui.use_vulkan=true
 ####################################
 # from variable PRODUCT_VENDOR_PROPERTIES
 ####################################
-ro.apex.updatable=true
 dalvik.vm.heapstartsize=8m
 dalvik.vm.heapgrowthlimit=192m
 dalvik.vm.heapsize=512m
-dalvik.vm.heaptargetutilization=0.75
-dalvik.vm.heapminfree=512k
-dalvik.vm.heapmaxfree=8m
+dalvik.vm.heaptargetutilization=0.6
+dalvik.vm.heapminfree=8m
+dalvik.vm.heapmaxfree=16m
+external_storage.projid.enabled=1
+external_storage.casefold.enabled=1
+external_storage.sdcardfs.enabled=0
 ro.zygote=zygote64_32
-# Removed by post_process_props.py because overridden by ro.config.ringtone?=Over_the_Horizon.ogg
-#ro.config.ringtone?=Ring_Synth_04.ogg
-# Removed by post_process_props.py because overridden by ro.config.notification_sound?=Spaceline.ogg
-#ro.config.notification_sound?=pixiedust.ogg
 # Removed by post_process_props.py because overridden by ro.zygote=zygote64_32
 #ro.zygote?=zygote32
 ro.logd.size.stats=64K
@@ -75,81 +200,88 @@ ro.carrier=unknown
 #ro.config.notification_sound?=OnTheHunt.ogg
 # Removed by post_process_props.py because overridden by ro.config.alarm_alert=Homecoming.ogg
 #ro.config.alarm_alert?=Alarm_Classic.ogg
+ro.recovery.usb.vid=18D1
+ro.recovery.usb.adb.pid=D001
+ro.recovery.usb.fastboot.pid=4EE0
 ro.vendor.sec.radio.def_network=9
 ro.radio.noril=no
 ro.telephony.default_cdma_sub=0
 ro.vendor.epdg.support=true
-ro.security.fips_skc.ver=2.1.1
-ro.security.fips_scrypto.ver=2.4
-ro.security.fips_fmp.ver=2.0
+ro.camera.disableJpegR=true
 ####################################
 # from variable PRODUCT_DEFAULT_PROPERTY_OVERRIDES
 ####################################
+persist.sys.sf.color_saturation=1.0
+debug.sf.show_refresh_rate_overlay_render_rate=true
+ro.surface_flinger.game_default_frame_rate_override=60
 ####################################
 # from variable PRODUCT_PROPERTY_OVERRIDES
 ####################################
-net.dns1=8.8.8.8
-net.dns2=8.8.4.4
-persist.demo.hdmirotationlock=false
+ro.vendor.config.release_version=20190306
+ro.incremental.enable=yes
 dev.usbsetting.embedded=on
-ro.debug_level=0x494d
-ro.ril.ecclist=911,112
 aaudio.mmap_policy=2
 aaudio.mmap_exclusive_policy=2
 aaudio.hw_burst_min_usec=2000
-wifi.interface=wlan0
+ro.control_privapp_permissions=enforce
 ro.surface_flinger.vsync_event_phase_offset_ns=0
 ro.surface_flinger.vsync_sf_event_phase_offset_ns=0
 ro.surface_flinger.max_frame_buffer_acquired_buffers=3
 ro.surface_flinger.running_without_sync_framework=false
 ro.surface_flinger.use_color_management=false
-ro.surface_flinger.has_wide_color_display=true
-ro.surface_flinger.has_HDR_display=true
-persist.sys.sf.color_saturation=1.0
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.has_HDR_display=false
 debug.sf.latch_unsignaled=1
+debug.sf.auto_latch_unsignaled=0
 debug.sf.high_fps_late_app_phase_offset_ns=0
 debug.sf.high_fps_late_sf_phase_offset_ns=0
 debug.sf.disable_backpressure=1
 ro.opengles.version=196610
-ro.vendor.ddk.set.afbc=1
+debug.slsi_platform=1
+debug.hwc.winupdate=1
+ro.crypto.volume.filenames_mode=aes-256-cts
+ro.lmk.use_minfree_levels=true
+persist.vendor.multithreaded_present=0
+persist.vendor.layer_batch_command=0
+ro.hw.wfd_use_c2_encoder=1
 ro.hw.use_hwc_services=1
-ro.hw.use_virtual_display=1
-ro.hw.use_disable_composition_type_gles=1
-ro.hw.use_secure_encoder_only=1
-ro.hw.use_hdrui_gles_conversion=1
+ro.hw.use_contig_memory_for_scratch_buf=1
+debug.stagefright.c2inputsurface=-1
+debug.stagefright.ccodec_strict_type=true
+debug.stagefright.ccodec_lax_type=true
+debug.stagefright.c2-poolmask=458752
+media.c2.dmabuf.padding=512
+debug.c2.use_dmabufheaps=0
+debug.stagefright.ccodec_delayed_params=1
+ro.vendor.gpu.dataspace=1
+ro.hardware.egl=mali
+ro.hardware.vulkan=mali
+graphics.gpu.profiler.support=true
 security.ASKS.policy_version=00000000
+security.ASKS.delta_policy_version=00000000
 security.ASKS.version=0
 security.ASKS.time_value=00000000
 security.ASKS.rufs_enable=true
 security.ADP.version=0
 security.ADP.policy_version=00000000
-sys.config.activelaunch_enable=true
+security.ASKS.smsfilter_enable=false
+security.ASKS.smsfilter_target=false
+security.ASKS.safeinstall.remote.control.enable=false
+security.ASKS.safeinstall.enable=true
 drm.service.enabled=true
-ro.control_privapp_permissions=enforce
-sys.config.ibs.enable=false
-ro.security.vpnpp.ver=2.4
-ro.security.vpnpp.release=1.0
 sys.config.hardcoder.enable=false
-ro.vendor.sec.radio.def_network=9
-ro.radio.noril=no
-ro.telephony.default_cdma_sub=0
-ro.vendor.epdg.support=true
-##############################
-# added for fix vulkan xd
-ro.hardware.egl=mali
-ro.hardware.vulkan=mali
-##############################
+ro.security.cass.feature=1
+sys.config.activelaunch_enable=true
 ro.hardware.keystore=mdfpp
 ro.hardware.keystore_desede=true
-ro.security.keystore.keytype=sakv2,gak,
+ro.security.keystore.keytype=gak,rkp
+ro.security.vpnpp.ver=2.4
+ro.security.vpnpp.release=2.0
+ro.apk_verity.mode=2
 security.securehw.available=false
 security.securenvm.available=false
-ro.security.cass.feature=1
-ro.security.vpnpp.ver=2.4
-ro.security.vpnpp.release=1.0
-exynos.wlbtlog.path=/data/vendor/log/wlbt/
-sys.perf.hmp=4:4
-ro.config.ringtone=Over_the_Horizon_2024.ogg
+sys.config.ibs.enable=false
+ro.config.ringtone=Galaxy_Bells.ogg
 ro.config.notification_sound=Spaceline.ogg
 ro.config.alarm_alert=Homecoming.ogg
 ro.config.media_sound=Media_preview_Touch_the_light.ogg
@@ -157,55 +289,50 @@ ro.config.ringtone_2=Atomic_Bell.ogg
 ro.config.notification_sound_2=Signal.ogg
 ro.config.vc_call_vol_steps=8
 ro.sf.lcd_density=320
-ro.frp.pst=
-ro.slmk.dha_cached_min=3
-ro.slmk.dha_cached_max=10
-ro.slmk.dha_empty_min=8
-ro.slmk.dha_empty_max=20
-ro.slmk.dha_lmk_scale=0.569
-ro.slmk.add_bonusEFK=2
-ro.slmk.v_bonusEFK=44673
+ro.slmk.dha_cached_min=2
+ro.slmk.dha_empty_min=4
+ro.slmk.dha_empty_max=16
 ro.slmk.dha_2ndprop_thMB=4096
-ro.slmk.2nd.dha_cached_max=18
+ro.slmk.3rd.over_thMB=6144
 ro.slmk.2nd.dha_empty_max=30
-ro.slmk.custom_sw_limit=250
-ro.slmk.2nd.custom_sw_limit=275
-ro.slmk.upgrade_pressure=50
-ro.slmk.2nd.upgrade_pressure=80
-ro.slmk.2nd.custom_tm_limit=1000
-ro.slmk.max_snapshot_num=3
-ro.slmk.dha_pwhl_key=584
-ro.slmk.dha_onlyact_key=8
-ro.slmk.2nd.dha_pwhl_key=540
-ro.slmk.2nd.dha_onlyact_key=24
-ro.slmk.cur_trim_cached_num=5
-ro.slmk.ipservice_except=false
-ro.slmk.use_crikill_booster=false
-ro.slmk.use_light_dr_killbooster=true
-ro.slmk.enable_upgrade_criadj=true
-ro.slmk.2nd.use_crikill_booster=false
-ro.slmk.base_swaptotal=2560
-ro.slmk.cam_dha_ver=3
+ro.slmk.add_bonusEFK=2
+ro.slmk.v_bonusEFK=30720
 ro.slmk.beks_enable=true
-ro.slmk.beks_key=293
-ro.slmk.plg_key=1
-ro.slmk.2nd.plg_key=3
+ro.slmk.beks_key=1455
+ro.slmk.psi_critical=150
+ro.slmk.freelimit_val=14
+ro.slmk.dha_lmk_scale=0.545
+ro.slmk.enable_upgrade_criadj=true
+ro.slmk.cam_dha_ver=19
+ro.slmk.swap_free_low_percentage=25
+ro.slmk.2nd.swap_free_low_percentage=35
+ro.slmk.plg_memory_th=3072
+ro.slmk.plg_key=9220
 ro.slmk.dec_EFK_enable=true
-ro.slmk.chimera_kill_boost_on_heavy=true
-ro.slmk.chimera_strategy_4gb=870,10,5,1406
+ro.slmk.v_decrease_EFK=20
+ro.slmk.max_snapshot_num=3
+ro.slmk.use_thrash_dr_killboost=true
+ro.slmk.trim_sec_policy=true
+ro.slmk.chimera_strategy_4gb=460,8,8,1406
+ro.slmk.chimera_strategy_6gb=1300,14,9,2034
+ro.slmk.chimera_heavy_launch_param=80,25
+ro.slmk.chimera.protect_activitytime_ms=600000
+ro.slmk.chimera.quickreclaim_enable=true
+ro.slmk.chimera.quickreclaim_big_game_enable=true
 ro.config.systemaudiodebug=abox
 ro.vendor.nfc.feature.chipname=NXP_SN100U
 ro.vendor.nfc.support.advancedsetting=false
 ro.vendor.nfc.support.autoselect=true
 ro.vendor.nfc.support.defaultaid=true
 ro.vendor.nfc.support.nonaid=true
-ro.vendor.nfc.support.othercategory=true
 ro.vendor.nfc.support.uicc=true
 ro.camera.notify_nfc=1
-ro.vendor.nfc.info.antpos=2
 ro.vendor.nfc.support.ese=false
-# Auto-added by post_process_props.py
-persist.sys.usb.config=mtp
+ro.vendor.nfc.info.antpos=2
+ro.vendor.nfc.info.antposX=37.5
+ro.vendor.nfc.info.antposY=34.5
+ro.vendor.nfc.info.deviceWidth=78.0
+ro.vendor.nfc.info.deviceHeight=167.7
+ro.vendor.nfc.info.deviceFoldable=false
 # end of file
-wlan.wfd.hdcp=disable
-ro.surface_flinger.enable_frame_rate_override=false
+

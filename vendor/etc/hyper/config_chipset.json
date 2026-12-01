@@ -2,11 +2,44 @@
   "Resources": [
     {
       "Name": "CPUMaxFreq",
+      "FreqTablePath": "/sys/devices/system/cpu/cpufreq_limit/cpufreq_table",
+      "BoostPath": "/sys/devices/system/cpu/cpufreq_limit/cpufreq_max_limit",
+      "DefaultValue": "-1",
+      "Priority": "low",
       "HighFreqLimitNum": "0"
     },
     {
       "Name": "CPUMinFreq",
+      "FreqTablePath": "/sys/devices/system/cpu/cpufreq_limit/cpufreq_table",
+      "BoostPath": "/sys/devices/system/cpu/cpufreq_limit/cpufreq_min_limit",
+      "DefaultValue": "-1",
+      "Priority": "high",
       "HighFreqLimitNum": "0"
+    },
+    {
+      "Name": "LPMDisable",
+      "Handler": "sysfs",
+      "FreqTablePath": "",
+      "BoostPath": "/sys/devices/platform/exynos-ufcc/ucc/cstate_control",
+      "DefaultValue": "1",
+      "Priority": "high",
+      "Values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "Name": "LPMDisableLevel",
+      "ID": "0x10003001",
+      "Handler": "sysfs",
+      "FreqTablePath": "",
+      "BoostPath": "/sys/devices/platform/exynos-ufcc/ucc/cstate_control_level",
+      "DefaultValue": "0",
+      "Priority": "high",
+      "Values": [
+        "0",
+        "1"
+      ]
     }
   ],
   "Hints": [
@@ -18,6 +51,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "1456000"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -29,6 +66,10 @@
         {
             "Resource" : "CPUMinFreq",
             "Value" : "1456000"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -40,6 +81,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "1300000"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -55,6 +100,10 @@
         {
           "Resource": "GPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -66,6 +115,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "1456000"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -81,6 +134,10 @@
         {
           "Resource": "GPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -92,6 +149,10 @@
         {
             "Resource" : "CPUMinFreq",
             "Value" : "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -158,6 +219,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -168,6 +233,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -178,6 +247,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -188,6 +261,10 @@
         {
           "Resource": "CPUMinFreq",
           "Value": "100#"
+        },
+        {
+          "Resource": "LPMDisableLevel",
+          "Value": "1"
         }
       ]
     },
@@ -257,10 +334,6 @@
         },
         {
             "Resource" : "CPUMinFreq",
-            "Value" : "100%"
-        },
-        {
-            "Resource" : "LPMDisable",
             "Value" : "100%"
         }
       ]

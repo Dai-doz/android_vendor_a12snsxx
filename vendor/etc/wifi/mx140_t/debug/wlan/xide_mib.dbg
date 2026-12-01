@@ -361,8 +361,6 @@ Element unifiFrameResponseNdmTimeOut  BasicType integer  BERType integer  OID 1.
 Element unifiMLMESTAKeepAliveFailure  BasicType integer  BERType string  OID 1.2.3.1.2842  Access read_write  PSID 2842  Default 0  BFType bool  BFAccess RW
 Element unifiMiscFeaturesActivated  BasicType string  BERType string  OID 1.2.3.1.2880  Access read_only  Min 18  Max 18  PSID 2880  BFType var  BFAccess RO
 Element unifiAppendixVersions  BasicType string  BERType string  OID 1.2.3.1.2881  Access read_only  Min 4  Max 4  PSID 2881  BFType var  BFAccess RO
-Element unifiIgmpGuardInterval  BasicType integer  BERType integer  OID 1.2.3.1.2908  Access read_write  Min 5  Max 1000  PSID 2908  Default 10  BFType uint16  BFAccess RW
-Element unifiDTIMMultiplier  BasicType integer  BERType integer  OID 1.2.3.1.3002  Access read_write  Min 0  Max 9  PSID 3002  Default 0  SetFunction mibuint16set  BFType uint16  BFAccess RW
 Element unifiCSROnlyMIBShield  BasicType integer  BERType integer  OID 1.2.3.1.4001  Access not_accessible  NamedValues open:1:warn:2:guard:3:alarm:4  NamedValues open:1:warn:2:guard:3:alarm:4  PSID 4001  Default 2  Hide   BFType uint16  BFAccess NA
 Element unifiPrivateBbbTxFilterConfig  BasicType integer  BERType integer  OID 1.2.3.1.4071  Access read_write  PSID 4071  Default 0x17  Hide   BFType uint16  BFAccess RW
 Element unifiPrivateSWAGCFrontEndGain  BasicType integer  BERType integer  OID 1.2.3.1.4075  Access read_write  Min -128  Max 127  PSID 4075  Default 0  Hide   BFType int16  BFAccess RW

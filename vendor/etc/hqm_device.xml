@@ -113,7 +113,7 @@
         <sysfs_node type="S" key="LIFEA" value="/sys/class/sec/ufs/lt" clear="0" >
             <key_info keyname="LIFEA" min="1" max="9" desc1="UFS Life Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_err_sum" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_err_sum" clear="1">
             <key_info keyname="OPERR" min="" max="" desc1="OPeration ERRor count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="UICCMD" min="" max="" desc1="UIC CMD error count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="UICERR" min="" max="" desc1="UIC unipro layer ERRor count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
@@ -121,13 +121,13 @@
             <key_info keyname="UTPERR" min="" max="" desc1="UTP cmd ERRor count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="QUERYERR" min="" max="" desc1="QUERY cmd ERRor count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_op_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_op_cnt" clear="1">
             <key_info keyname="HWRESET" min="" max="" desc1="HWRESET count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="LINKFAIL" min="" max="" desc1="Link startup failure count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="H8ENTERFAIL" min="" max="" desc1="Hibern8 enter failure count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="H8EXITFAIL" min="" max="" desc1="Hibern8 exit failure count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_query_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_query_cnt" clear="1">
             <key_info keyname="NOPERR" min="0" max="20" desc1="NOP ERRor count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="R_DESC" min="0" max="20" desc1="Read Desc error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="W_DESC" min="0" max="20" desc1="Write Desc error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
@@ -138,7 +138,7 @@
             <key_info keyname="C_FLAG" min="0" max="20" desc1="Clear Flag error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="T_FLAG" min="0" max="20" desc1="Toggle Flag error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_uic_cmd_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_uic_cmd_cnt" clear="1">
             <key_info keyname="TESTMODE" min="0" max="20" desc1="DME_TEST_MODE error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="DME_GET" min="0" max="20" desc1="DME_GET error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="DME_SET" min="0" max="20" desc1="DME_SET error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
@@ -153,7 +153,7 @@
             <key_info keyname="H8ENTER" min="0" max="20" desc1="DME_HIBER_ENTER error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="H8EXIT" min="0" max="20" desc1="DME_HIBER_EXIT error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_uic_err_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_uic_err_cnt" clear="1">
             <key_info keyname="PAERR" min="0" max="20" desc1="PA_GENERIC_ERROR count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="DLPAINITERROR" min="0" max="20" desc1="DL_PA_INIT_ERROR count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="DLNAC" min="0" max="20" desc1="DL_NAC_RECEIVED count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
@@ -162,7 +162,7 @@
             <key_info keyname="TLERR" min="0" max="20" desc1="TL_ERROR count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="DMEERR" min="0" max="20" desc1="DME_ERROR count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_utp_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_utp_cnt" clear="1">
             <key_info keyname="UTMRQTASK" min="0" max="20" desc1="UTMR QUERY_TASK error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="UTMRATASK" min="0" max="20" desc1="UTMR ABORT_TASK error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="UTRR" min="0" max="20" desc1="READ error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
@@ -171,12 +171,26 @@
             <key_info keyname="UTRUNMAP" min="0" max="20" desc1="UNMAP error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="UTRETC" min="0" max="20" desc1="ETC error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_fatal_cnt" clear="0">
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_fatal_cnt" clear="1">
             <key_info keyname="DFE" min="0" max="20" desc1="Device Fatal Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="CFE" min="0" max="20" desc1="Controller Fatal Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="SBFE" min="0" max="20" desc1="System Bus Fatal Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="CEFE" min="0" max="20" desc1="Crypto Engine Fatal Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="LLE" min="0" max="20" desc1="Link Lost Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
+        </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/sense_err_count" clear="1" >
+            <key_info keyname="MEDIUM" min="0" max="20" desc1="Medium Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="HWERR" min="0" max="20" desc1="HW Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/kernel/blk_sec_stats/diskios" clear="1" >
+            <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadC" min="" max="" desc1="Read Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadKB" min="" max="" desc1="Read KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteC" min="" max="" desc1="Write Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
         <sysfs_node type="M" key="" value="/sys/block/sda/diskios" clear="1" >
             <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
@@ -186,13 +200,17 @@
             <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/sense_err_count" clear="0" >
-            <key_info keyname="MEDIUM" min="0" max="20" desc1="Medium Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
-            <key_info keyname="HWERR" min="0" max="20" desc1="HW Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
-        </sysfs_node>
+      </condition_info>
+      <condition_info path="/sys/class/sec/ufs/lc" value="" >
         <sysfs_node type="S" key="UFSLC" value="/sys/class/sec/ufs/lc" clear="0" >
             <key_info keyname="UFSLC" min="" max="" desc1="UFS LVD count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
+      </condition_info>
+      <condition_info path="/sys/class/sec/ufs/flt" value="" >
+        <sysfs_node type="S" key="FLT" value="/sys/class/sec/ufs/flt" clear="0" >
+            <key_info keyname="FLT" min="0" max="255" desc1="UFS Firmware Life Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
       </condition_info>
       <!-- Legacy : /sys/class/scsi_host/host0/ -->
@@ -271,6 +289,23 @@
             <key_info keyname="CEFE" min="0" max="20" desc1="Crypto Engine Fatal Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
             <key_info keyname="LLE" min="0" max="20" desc1="Link Lost Error count" desc2="" desc3="" desc4="" type1="0" type2="0"/>
         </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/sense_err_count" clear="0" >
+            <key_info keyname="MEDIUM" min="0" max="20" desc1="Medium Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="HWERR" min="0" max="20" desc1="HW Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
+        <sysfs_node type="S" key="UFSLC" value="/sys/class/scsi_host/host0/lc" clear="0" >
+            <key_info keyname="UFSLC" min="" max="" desc1="UFS LVD count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/kernel/blk_sec_stats/diskios" clear="1" >
+            <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadC" min="" max="" desc1="Read Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadKB" min="" max="" desc1="Read KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteC" min="" max="" desc1="Write Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
         <sysfs_node type="M" key="" value="/sys/block/sda/diskios" clear="1" >
             <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="ReadC" min="" max="" desc1="Read Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
@@ -279,13 +314,38 @@
             <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/sense_err_count" clear="0" >
-            <key_info keyname="MEDIUM" min="0" max="20" desc1="Medium Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
-            <key_info keyname="HWERR" min="0" max="20" desc1="HW Error count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+      </condition_info>
+    </hwparam_info>
+    <hwparam_info compID="UFS" feature="DUFS" hitType="sm" compVer="0.0" compManufacture="" order_compID="2" order_feature="2" >
+      <condition_info path="/sys/class/scsi_host/host0/SEC_UFS_s_info" value="" >
+        <sysfs_node type="S" key="UFSELI" value="/sys/class/sec/ufs/eli" clear="0" >
+            <key_info keyname="UFSELI" min="" max="" desc1="UFS end of life info" desc2="" desc3="" desc4="" type1="1" type2="0"/>
         </sysfs_node>
-        <sysfs_node type="S" key="UFSLC" value="/sys/class/scsi_host/host0/lc" clear="0" >
-            <key_info keyname="UFSLC" min="" max="" desc1="UFS LVD count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        <sysfs_node type="S" key="UFSIC" value="/sys/class/sec/ufs/ic" clear="0" >
+            <key_info keyname="UFSIC" min="" max="" desc1="UFS init count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+        </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/class/scsi_host/host0/SEC_UFS_s_info" clear="0">
+            <key_info keyname="I_CNT" min="" max="" desc1="UFS init count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="RR_CNT" min="" max="" desc1="Read reclaim count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="IBB_CNT" min="" max="" desc1="Initial Bad Block count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="RBB_CNT" min="" max="" desc1="runtime bad block count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="RRB_CNT" min="" max="" desc1="remain reserved block count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="PI_CNT" min="" max="" desc1="PON initialization count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="SI_CNT" min="" max="" desc1="SPOR initialization count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="HI_CNT" min="" max="" desc1="HW reset initialization count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="LC_CNT" min="" max="" desc1="VCC LVD Count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="QLC_CNT" min="" max="" desc1="VCCQ LVD count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="THT_CNT" min="" max="" desc1="Too high Temp. count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="TLT_CNT" min="" max="" desc1="Too Low Temp. count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="MSBE_CNT" min="" max="" desc1="Max SLC block erase count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="ASBE_CNT" min="" max="" desc1="Average SLC block erase count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="MXBE_CNT" min="" max="" desc1="Max XLC block erase count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="AXBE_CNT" min="" max="" desc1="Average XLC block erase count" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="TBW" min="" max="" desc1="Total Data Units Written (Total TBW)" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="WB_TBW" min="" max="" desc1="Data Units Written to WB Buffers(WB TBW)" desc2="" desc3="" desc4="" type1="1" type2="0"/>
+            <key_info keyname="R0_TBW" min="" max="" desc1="Data Units Written to WB Buffers(RPMB0 TBW)" desc2="" desc3="" desc4="" type1="1" type2="0"/>
         </sysfs_node>
       </condition_info>
     </hwparam_info>
@@ -350,7 +410,7 @@
     <!-- Device : eMMC / Storage -->
     <hwparam_info compID="MMC" feature="EMMC" hitType="sm" compVer="0.0" compManufacture="" order_compID="2" order_feature="1" >
       <condition_info path="/sys/class/sec/mmc/mmc_data" value="" >
-        <sysfs_node type="M" key="" value="/sys/class/sec/mmc/mmc_data" clear="0" >
+        <sysfs_node type="M" key="" value="/sys/class/sec/mmc/mmc_data" clear="1" >
             <key_info keyname="GE" min="" max="" desc1="General Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="CC" min="" max="" desc1="Card Controller Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="ECC" min="0" max="100" desc1="Card ECC Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
@@ -371,6 +431,16 @@
             <key_info keyname="SPEEDMODE" min="" max="" desc1="Current Bus Speed Mode" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="LIFE" min="" max="" desc1="Lifetime" desc2="" desc3="" desc4="" type1="1" type2="0"/>
         </sysfs_node>
+        <sysfs_node type="M" key="" value="/sys/kernel/blk_sec_stats/diskios" clear="1" >
+            <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadC" min="" max="" desc1="Read Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="ReadKB" min="" max="" desc1="Read KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteC" min="" max="" desc1="Write Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
+        </sysfs_node>
         <sysfs_node type="M" key="" value="/sys/block/mmcblk0/diskios" clear="1" >
             <key_info keyname="Hours" min="" max="" desc1="Elapsed Hours" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="ReadC" min="" max="" desc1="Read Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
@@ -379,6 +449,7 @@
             <key_info keyname="WriteKB" min="" max="" desc1="Write KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardC" min="" max="" desc1="Discard Count" desc2="" desc3="" desc4="" type1="1" type2="0" />
             <key_info keyname="DiscardKB" min="" max="" desc1="Discard KBs" desc2="" desc3="" desc4="" type1="1" type2="0" />
+            <key_info keyname="IOT" min="" max="" desc1="IO Time" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
       </condition_info>
     </hwparam_info>
@@ -389,7 +460,7 @@
         <sysfs_node type="S" key="CDCNT" value="/sys/class/sec/sdcard/cd_cnt" clear="0" >
             <key_info keyname="CDCNT" min="0" max="500" desc1="Card Detection count" desc2="" desc3="" desc4="" type1="1" type2="0" />
         </sysfs_node>
-        <sysfs_node type="M" key="" value="/sys/class/sec/sddata/sd_data" clear="0" >
+        <sysfs_node type="M" key="" value="/sys/class/sec/sddata/sd_data" clear="1" >
             <key_info keyname="GE" min="" max="" desc1="General Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="CC" min="" max="" desc1="Card Controller Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
             <key_info keyname="ECC" min="0" max="100" desc1="Card ECC Error" desc2="" desc3="" desc4="" type1="1" type2="0"/>
@@ -498,17 +569,6 @@
         <sysfs_node type="S" key="TRIC" value="/sys/class/sec/tsp/ic_reset_count" clear="0" >
             <key_info keyname="TRIC" min="" max="" desc1="ic reset count" desc2="" desc3="" desc4="" type1="1" type2="99"/>
         </sysfs_node>
-    </hwparam_info>
-
-    <hwparam_info compID="TSP" feature="TCHA" hitType="sm" compVer="0.0" compManufacture="" order_compID="5" order_feature="2" >
-        <sysfs_node type="M" key="" value="/sys/class/sec/tsp/read_ambient_info" clear="0" >
-            <key_info keyname="TAMB_MAX" min="0" max="0" desc1="touch ambient data max value" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-            <key_info keyname="TAMB_MAX_TX" min="0" max="0" desc1="touch ambient data max value tx position" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-            <key_info keyname="TAMB_MAX_RX" min="0" max="0" desc1="touch ambient data max value rx position" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-            <key_info keyname="TAMB_MIN" min="0" max="0" desc1="touch ambient data min value" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-            <key_info keyname="TAMB_MIN_TX" min="0" max="0" desc1="touch ambient data min value tx position" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-            <key_info keyname="TAMB_MIN_RX" min="0" max="0" desc1="touch ambient data min value rx position" desc2="" desc3="" desc4="" type1="1" type2="99"/>
-	</sysfs_node>
     </hwparam_info>
 
     <hwparam_info compID="TSP" feature="HKEY" hitType="sm" compVer="0.0" compManufacture="" order_compID="5" order_feature="4" >
@@ -651,7 +711,8 @@
     </hwparam_info>
 
     <!-- Device : Overheat -->
-    <hwparam_info compID="Overheat" feature="" hitType="" compVer="" compManufacture="" order_compID="7" order_feature="1" >
+    <hwparam_info compID="Overheat" feature="SDTM" hitType="sm" compVer="0.0" compManufacture="" order_compID="7" order_feature="1" >
+            <sysfs_node type="M" key="" value="/sys/kernel/exynos-thermal/time_in_state_json" clear="0" />
     </hwparam_info>
 
     <!-- Device : Power -->

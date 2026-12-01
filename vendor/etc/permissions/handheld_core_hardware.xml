@@ -37,6 +37,8 @@
     <feature name="android.hardware.microphone" />
     <feature name="android.hardware.screen.portrait" />
     <feature name="android.hardware.screen.landscape" />
+    <!-- Indicate support for the Android security model per the CDD. -->
+    <feature name="android.hardware.security.model.compatible" />
 
     <!-- basic system services -->
     <feature name="android.software.app_widgets" />
@@ -58,6 +60,9 @@
 
     <!-- Feature to specify if the device support managed users. -->
     <feature name="android.software.managed_users" notLowRam="true"/>
+
+    <!-- Feature to specify if the device supports controls. -->
+    <feature name="android.software.controls"/>
 
     <!-- Devices with all optimizations required to support VR Mode and
          pass all CDD requirements for this feature may include
